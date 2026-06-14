@@ -1,0 +1,20 @@
+[project]
+name = "comfyui_gemma4"
+description = "ComfyUI custom nodes for Gemma 4 multimodal AI"
+version = "1.0.0"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+dependencies = [
+    "torch",
+    "numpy",
+    "Pillow",
+    "modelscope",
+]
+
+[project.urls]
+Repository = "https://github.com/mailzwj/ComfyUI-Gemma4"
+
+[tool.comfy]
+PublisherId = "meet-ai"
+DisplayName = "Gemma 4 - Multimodal AI"
+Icon = ""
